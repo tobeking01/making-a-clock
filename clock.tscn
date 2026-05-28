@@ -1,0 +1,183 @@
+[gd_scene format=3 uid="uid://isc8ieler7sb"]
+
+[ext_resource type="Script" uid="uid://bhu1kesbmqvae" path="res://node_2d.gd" id="2_kig64"]
+
+[sub_resource type="Gradient" id="Gradient_5rrw5"]
+offsets = PackedFloat32Array(0.99755585, 1)
+colors = PackedColorArray(0.9899029, 0.9899028, 0.9899028, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_venu5"]
+gradient = SubResource("Gradient_5rrw5")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.50183153, 0.4969475)
+fill_to = Vector2(1, 0.4993895)
+
+[sub_resource type="LabelSettings" id="LabelSettings_5rrw5"]
+font_size = 22
+font_color = Color(0.08524493, 0.08524493, 0.08524492, 1)
+
+[node name="Clock" type="Node2D" unique_id=1976885188]
+
+[node name="Engine" type="Node2D" parent="." unique_id=332311524]
+position = Vector2(576, 324)
+script = ExtResource("2_kig64")
+
+[node name="Face" type="Sprite2D" parent="Engine" unique_id=314048117]
+texture = SubResource("GradientTexture2D_venu5")
+
+[node name="number12" type="Node2D" parent="Engine/Face" unique_id=929019110]
+
+[node name="Label1" type="Label" parent="Engine/Face/number12" unique_id=850322711]
+offset_left = -16.0
+offset_top = -120.0
+offset_right = 16.0
+offset_bottom = -89.0
+text = "12"
+label_settings = SubResource("LabelSettings_5rrw5")
+horizontal_alignment = 1
+
+[node name="Number1" type="Node2D" parent="Engine/Face" unique_id=1701549238]
+rotation = 0.5235988
+
+[node name="Label1" type="Label" parent="Engine/Face/Number1" unique_id=1757345965]
+offset_left = -16.0
+offset_top = -120.0
+offset_right = 16.0
+offset_bottom = -89.0
+text = "1"
+label_settings = SubResource("LabelSettings_5rrw5")
+horizontal_alignment = 1
+
+[node name="Number2" type="Node2D" parent="Engine/Face" unique_id=345204732]
+rotation = 1.0471976
+
+[node name="Label1" type="Label" parent="Engine/Face/Number2" unique_id=1910417527]
+offset_left = -16.0
+offset_top = -120.0
+offset_right = 16.0
+offset_bottom = -89.0
+text = "2"
+label_settings = SubResource("LabelSettings_5rrw5")
+horizontal_alignment = 1
+
+[node name="Number3" type="Node2D" parent="Engine/Face" unique_id=400577298]
+rotation = 1.5707964
+
+[node name="Label1" type="Label" parent="Engine/Face/Number3" unique_id=1523107104]
+offset_left = -16.0
+offset_top = -120.0
+offset_right = 16.0
+offset_bottom = -89.0
+text = "3"
+label_settings = SubResource("LabelSettings_5rrw5")
+horizontal_alignment = 1
+
+[node name="Number4" type="Node2D" parent="Engine/Face" unique_id=1179359761]
+rotation = 2.0943952
+
+[node name="Label1" type="Label" parent="Engine/Face/Number4" unique_id=1484697303]
+offset_left = -16.0
+offset_top = -120.0
+offset_right = 16.0
+offset_bottom = -89.0
+text = "4"
+label_settings = SubResource("LabelSettings_5rrw5")
+horizontal_alignment = 1
+
+[node name="Number5" type="Node2D" parent="Engine/Face" unique_id=1648987766]
+rotation = 2.6179938
+
+[node name="Label1" type="Label" parent="Engine/Face/Number5" unique_id=1761108725]
+offset_left = -16.0
+offset_top = -120.0
+offset_right = 16.0
+offset_bottom = -89.0
+text = "5"
+label_settings = SubResource("LabelSettings_5rrw5")
+horizontal_alignment = 1
+
+[node name="Number6" type="Node2D" parent="Engine/Face" unique_id=801625845]
+rotation = 3.1415927
+
+[node name="Label1" type="Label" parent="Engine/Face/Number6" unique_id=2030223711]
+offset_left = -16.0
+offset_top = -120.0
+offset_right = 16.0
+offset_bottom = -89.0
+text = "6"
+label_settings = SubResource("LabelSettings_5rrw5")
+horizontal_alignment = 1
+
+[node name="Number7" type="Node2D" parent="Engine/Face" unique_id=23592175]
+rotation = 3.6651914
+
+[node name="Label1" type="Label" parent="Engine/Face/Number7" unique_id=302448311]
+offset_left = -16.0
+offset_top = -120.0
+offset_right = 16.0
+offset_bottom = -89.0
+text = "7"
+label_settings = SubResource("LabelSettings_5rrw5")
+horizontal_alignment = 1
+
+[node name="Number8" type="Node2D" parent="Engine/Face" unique_id=1525360726]
+rotation = 4.1887903
+
+[node name="Label1" type="Label" parent="Engine/Face/Number8" unique_id=1291336357]
+offset_left = -16.0
+offset_top = -120.0
+offset_right = 16.0
+offset_bottom = -89.0
+text = "8"
+label_settings = SubResource("LabelSettings_5rrw5")
+horizontal_alignment = 1
+
+[node name="Number9" type="Node2D" parent="Engine/Face" unique_id=1222133519]
+rotation = 4.712389
+
+[node name="Label1" type="Label" parent="Engine/Face/Number9" unique_id=1513277349]
+offset_left = -16.0
+offset_top = -120.0
+offset_right = 16.0
+offset_bottom = -89.0
+text = "9"
+label_settings = SubResource("LabelSettings_5rrw5")
+horizontal_alignment = 1
+
+[node name="Number10" type="Node2D" parent="Engine/Face" unique_id=1098622813]
+rotation = 5.2359877
+
+[node name="Label1" type="Label" parent="Engine/Face/Number10" unique_id=760885748]
+offset_left = -16.0
+offset_top = -120.0
+offset_right = 16.0
+offset_bottom = -89.0
+text = "10"
+label_settings = SubResource("LabelSettings_5rrw5")
+horizontal_alignment = 1
+
+[node name="Number11" type="Node2D" parent="Engine/Face" unique_id=2057613042]
+rotation = 5.7595863
+
+[node name="Label1" type="Label" parent="Engine/Face/Number11" unique_id=731361926]
+offset_left = -16.0
+offset_top = -120.0
+offset_right = 16.0
+offset_bottom = -89.0
+text = "11"
+label_settings = SubResource("LabelSettings_5rrw5")
+horizontal_alignment = 1
+
+[node name="HourArm" type="Polygon2D" parent="Engine" unique_id=2110568799]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(0, -64, -16, -32, -16, 16, 16, 16, 16, -32)
+
+[node name="MinuteArm" type="Polygon2D" parent="Engine" unique_id=32199776]
+color = Color(0.13107538, 0.17346972, 0.49292016, 1)
+polygon = PackedVector2Array(0, -92, -8, -68, -8, 36, 8, 36, 8, -68)
+
+[node name="SecondArm" type="Polygon2D" parent="Engine" unique_id=670058752]
+color = Color(0.48095626, 0.18354198, 0.2617341, 1)
+polygon = PackedVector2Array(0, -92, -8, -52, -8, 4, 8, 4, 8, -52)
